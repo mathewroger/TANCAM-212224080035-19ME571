@@ -24,7 +24,8 @@ To generate a 3D surface by extruding a 2D profile along a specified direction u
 10. Inspect the resulting surface geometry.
 
 **OUTCOME**
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-10 at 11 37 48 AM" src="https://github.com/user-attachments/assets/ea4249b6-285d-49b6-b2ec-9ecc1475db39" />
+<img width="1911" height="857" alt="Screenshot 2026-12-28 144937" src="https://github.com/user-attachments/assets/baf375dd-be27-40f2-bb6c-68d84cb70a4f" />
+
 
 
 ## Result
