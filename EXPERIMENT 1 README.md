@@ -24,6 +24,8 @@ To create a 3D mechanical component using Pad and Pocket features in the 3DEXPER
 **outcome**
 
 <img width="1917" height="711" alt="Screenshot 2026-12-28 142747" src="https://github.com/user-attachments/assets/bc85a37e-82c1-450b-a26b-1757ef8c42dc" />
+<img width="1934" height="813" alt="image" src="https://github.com/user-attachments/assets/ef45a82c-2d6c-44b9-a347-57a099fd5303" />
+
 
 
 
